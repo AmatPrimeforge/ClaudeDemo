@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../backend.tests/ClaudeDemo.Tests/ClaudeDemo.Tests.csproj" />
+  <Project Path="ClaudeDemo/ClaudeDemo.csproj" />
+</Solution>
